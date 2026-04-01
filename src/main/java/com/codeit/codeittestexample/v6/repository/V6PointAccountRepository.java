@@ -8,7 +8,7 @@ import java.util.Optional;
 /**
  * {@link PointAccount} 엔티티를 조회하는 리포지토리다.
  */
-public interface PointAccountRepository extends JpaRepository<PointAccount, Long> {
+public interface V6PointAccountRepository extends JpaRepository<PointAccount, Long> {
 
     /**
      * 사용자 ID로 포인트 계정을 조회한다.
